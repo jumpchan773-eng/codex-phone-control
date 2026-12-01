@@ -1,0 +1,16 @@
+{
+  "name": "xiaomi-android-control",
+  "version": "0.1.0",
+  "description": "通过本机 Mobile Next 和 USB 操作小米或 Redmi 安卓手机，在屏幕上核对结果。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "小米手机操作助手",
+    "shortDescription": "从电脑查看和操作已授权连接的小米或 Redmi 手机。",
+    "category": "Productivity",
+    "capabilities": ["Read", "Interactive"],
+    "defaultPrompt": [
+      "只检查我的小米手机是否在线。",
+      "打开我的小米手机的系统设置，读出当前页面标题。"
+    ]
+  }
+}

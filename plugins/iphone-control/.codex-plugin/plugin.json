@@ -1,0 +1,16 @@
+{
+  "name": "iphone-control",
+  "version": "0.1.0",
+  "description": "在 Mac 上通过已配置的 Mobile Next 操作已配对的实体 iPhone，并核对手机屏幕上的结果。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "iPhone 操作助手",
+    "shortDescription": "从 Mac 操作已连接的 iPhone。",
+    "category": "Productivity",
+    "capabilities": ["Read", "Interactive"],
+    "defaultPrompt": [
+      "用 iPhone 操作助手查看连接的 iPhone 是否在线。",
+      "用 iPhone 操作助手打开我的 iPhone 设置里的电池页面，告诉我看到的当前电量。"
+    ]
+  }
+}

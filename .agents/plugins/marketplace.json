@@ -1,0 +1,32 @@
+{
+  "name": "codex-phone-control",
+  "interface": {
+    "displayName": "手机操作助手"
+  },
+  "plugins": [
+    {
+      "name": "iphone-control",
+      "source": {
+        "source": "local",
+        "path": "./plugins/iphone-control"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "xiaomi-android-control",
+      "source": {
+        "source": "local",
+        "path": "./plugins/xiaomi-android-control"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
